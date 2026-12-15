@@ -88,4 +88,11 @@ Hunter Hawks avoids that:
 
 ## License
 
-[MIT](LICENSE)
+Hunter Hawks original project code is available under the [MIT License](LICENSE).
+Copyright (c) 2026 Dave Isbitski.
+
+Third-party components retain their own licenses and notices. The MIT license
+does not cover third-party game artwork, content, names, logos, or trademarks
+shown in screenshots or referenced by the addon, including World of Warcraft
+content. Those remain with their respective owners; this repository does not
+grant permission to reuse them.
