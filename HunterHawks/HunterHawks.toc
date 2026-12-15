@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cff00ffffHunter Hawks|r
+## IconTexture: Interface\AddOns\HunterHawks\icon
+## Notes: Moves your hawks (the timers under your player frame) onto your target's nameplate, in front of Hunter's Mark and other debuffs.
+## Author: disbitski
+## Version: 1.0.0
+## SavedVariables: HunterHawksDB
+
+HunterHawks.lua
