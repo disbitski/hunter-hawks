@@ -10,6 +10,20 @@
 
 ---
 
+## Screenshots
+
+**In combat with a target:** both hawks lead the debuff row, ahead of Hunter's Mark and your other debuffs, each with its own countdown.
+
+<p align="center">
+  <img src="docs/nameplate.png" alt="Two hawk icons with 12 and 18 second countdowns at the front of the nameplate debuff row, followed by Hunter's Mark and another debuff">
+</p>
+
+**No target:** the hawks go back to their usual spot under the player frame.
+
+<p align="center">
+  <img src="docs/totems.png" alt="Two round hawk timers showing 7 s and 13 s under the player frame, next to the pet frame">
+</p>
+
 ## Why
 
 In WoW Forever, your hawks show as small round timers under your player frame (Blizzard's Totem frame). In a fight your eyes are on the enemy, not your portrait. Hunter Hawks puts the hawks in the nameplate debuff row, the row where Hunter's Mark sits, so you can track everything on the mob in one place.
